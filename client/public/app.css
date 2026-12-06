@@ -1,0 +1,30 @@
+/* Styles for the new pages only. The template's style.css is unchanged. */
+.product-item h3 a { color: inherit; }
+.product-style img.uploaded { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.app-page { min-height: 50vh; }
+.app-page .tabs a { color: inherit; }
+.app-message { text-align: center; padding: 20px 0; }
+.app-error { color: #a33; }
+.app-form { max-width: 520px; margin: 0 auto 40px; }
+.app-form h3 { margin-top: 24px; }
+.app-field { display: block; margin-bottom: 14px; }
+.app-field > span { display: block; margin-bottom: 4px; }
+.app-field input, .app-field select, .app-field textarea, .app-toolbar input, .app-toolbar select, .app-table select {
+  border: 1px solid #d9d5c9; background: #fff; padding: 8px 12px; font-family: var(--body-font); color: var(--dark-color);
+}
+.app-field input, .app-field select, .app-field textarea { width: 100%; }
+.app-toolbar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; margin-bottom: 30px; }
+.app-toolbar .btn { margin: 0; }
+.app-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.app-table { width: 100%; margin-bottom: 16px; }
+.app-table th, .app-table td { padding: 10px; border-bottom: 1px solid #e6e2d8; vertical-align: middle; text-align: left; }
+.app-thumb { width: 48px; height: 64px; object-fit: contain; margin-right: 8px; }
+.app-link { background: none; border: 0; padding: 0 6px; color: var(--accent-color); text-decoration: underline; cursor: pointer; }
+.app-step { background: var(--light-color); border: 0; width: 28px; height: 28px; margin: 0 8px; cursor: pointer; }
+.app-total { text-align: right; }
+.app-card { background: #fff; padding: 20px; margin-bottom: 20px; }
+.app-stat { text-align: center; }
+.app-chart { display: flex; justify-content: center; align-items: flex-end; gap: 40px; min-height: 220px; }
+.app-chart > div { text-align: center; }
+.app-bar { width: 48px; margin: 0 auto 8px; background: var(--accent-color); min-height: 2px; }
+.app-toast { position: fixed; right: 20px; bottom: 20px; z-index: 2000; background: var(--dark-color); color: #fff; padding: 12px 20px; }

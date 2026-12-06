@@ -1,0 +1,22 @@
+{
+  "name": "booksaw-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Book Store (MongoDB, Express, React, Node) on the BookSaw template",
+  "main": "server/index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev:client": "node scripts/build.js --watch",
+    "dev:server": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "start": "node server/index.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mongoose": "^8.9.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}
